@@ -1,0 +1,16 @@
+$ git clone gap2 clone-trustset-gaps
+$ cd clone-trustset-gaps && git rev-parse HEAD
+0e707f9ec27984e20d5d4f1a3bc0ef3e7c30b158
+$ python3 evidence/2026-12-25-trustset-gaps/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 30/30 cases passed
+digest: c35cb1256ccc5a7c885eac750d5c8a96f059b5f1a3bc0ef3e7c30b158
+$ cd evidence/2026-12-25-trustset-gaps && sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+clean-clone-transcript.txt: OK
+CLEAN CLONE PASS
