@@ -1,0 +1,239 @@
+{
+  "cases": [
+    {
+      "case": "flags_mask_allows_trustset_flags",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "tx_format_type20_delegatable",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_deepfreeze_flag_feature_off",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_deepfreeze_flag_feature_on",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_illegal_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_native_limit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_bad_currency_xrp_iou",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_negative_limit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_no_issuer_dst_needed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_valid_zero_limit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_no_delegate",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_no_delegate_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_granular_authorize_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_other_flag_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_quality_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_create_line_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_limit_change_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_setauth_without_requireauth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_setauth_with_requireauth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_self_fix_on",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_self_legacy_no_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_self_legacy_existing_line_cleanup",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_dst_missing_gated",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_disallow_incoming_new",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_disallow_incoming_existing_fixv1",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_amm_empty",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_amm_wrong_currency_lp",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_vault_new_line_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_pseudo_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_nofreeze_set_freeze",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_freeze_and_clear_same_tx",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_deepfreeze_without_freeze",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_deepfreeze_with_freeze_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_reserve_create_owner_lt2_zero",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_reserve_create_owner_ge2",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_quality_out_one_normalized",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_dst_missing_no_dst",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_noripple_negative_fix1578",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_noripple_negative_legacy_ignored",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_default_state_deletes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_reserve_increase_insuf",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_new_redundant_defaults",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_new_insuf_reserve",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_new_create_peer_no_default_ripple",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_auth_freeze_flags",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "8f8316fe90bbd4d95974469205f6a97738dcffff78a8ddc904a8fb562fcfc053",
+  "overall_pass": true,
+  "passed": 46,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 46
+}
