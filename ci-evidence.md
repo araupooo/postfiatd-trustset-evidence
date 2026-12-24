@@ -32,3 +32,9 @@ manifest, tamper detection, and clean clone all passed.
 Existing evidence CI run 51644807398
 (https://github.com/araupooo/postfiatd-trustset-evidence/actions/runs/51644807398)
 also concluded Success on the same commit.
+Tamper-abort (expected failure) at commit
+`101e63de1570083f9d772b533d6c4aacf4fdc140`: run 51649828533
+(https://github.com/araupooo/postfiatd-trustset-evidence/actions/runs/51649828533)
+concluded Failure as expected, annotation "Process completed
+with exit code 1"; tampered check reports `REPORT.md: FAILED`
+with remaining files OK.
