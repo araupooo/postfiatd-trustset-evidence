@@ -1,0 +1,44 @@
+name: evidence-gaps
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gap harness
+        run: |
+          python3 evidence/2026-12-25-trustset-gaps/harness/model.py > harness-gaps-output.json
+          python3 -c "import json; d=json.load(open('harness-gaps-output.json')); assert d['overall_pass'], d; print(d['passed'], '/', d['total'], d['digest'])"
+      - name: Upstream pin
+        run: bash evidence/2026-12-25-trustset-gaps/scripts/verify-upstream-pin.sh
+      - name: Manifest
+        working-directory: evidence/2026-12-25-trustset-gaps
+        run: sha256sum -c MANIFEST.sha256
+      - name: Tamper detection
+        run: |
+          rm -rf /tmp/tamper-check-gaps
+          cp -r evidence/2026-12-25-trustset-gaps /tmp/tamper-check-gaps
+          printf 'X' >> /tmp/tamper-check-gaps/REPORT.md
+          cd /tmp/tamper-check-gaps
+          if sha256sum -c MANIFEST.sha256; then
+            echo "tamper not detected"
+            exit 1
+          fi
+          echo "tamper detected as expected"
+      - name: Clean clone at this commit
+        run: |
+          rm -rf /tmp/clean-clone-check-gaps
+          git clone "https://github.com/${{ github.repository }}.git" /tmp/clean-clone-check-gaps
+          cd /tmp/clean-clone-check-gaps
+          git checkout "${{ github.sha }}"
+          test "$(git rev-parse HEAD)" = "${{ github.sha }}"
+          python3 evidence/2026-12-25-trustset-gaps/harness/model.py > /dev/null
+          cd evidence/2026-12-25-trustset-gaps
+          sha256sum -c MANIFEST.sha256
+          echo "clean clone pass at ${{ github.sha }}"
+# Tamper note: the tamper step appends one byte to a copy of
+# REPORT.md and requires sha256sum -c MANIFEST.sha256 to fail
+# (REPORT.md: FAILED, remaining files OK, nonzero exit). A
+# passing manifest check on the tampered copy fails this job.
