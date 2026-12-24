@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "case": "gap_no_tx_feature_gate_invoke_order",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_flag_mask_rejects_outside_bit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_field_numbers_ripple_state_optional_limit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_line_keylet_canonical_minmax_bhigh",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_islegalnet_native_mantissa_boundary",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_quality_in_one_asymmetry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_delegate_full_permission_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_delegate_granular_missing_each",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_delegate_limit_issuer_rewrite_side",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_preclaim_missing_dst_ungated_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_disallow_existing_without_fixv1_and_feature_off",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_amm_existing_line_and_lp_ok_pass",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_amm_missing_object_tec_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_vault_loanbroker_existing_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_deepfreeze_clear_while_deep_and_clear_both",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_nofreeze_deep_and_compute_noop",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_apply_legacy_self_line_deleted",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_apply_stored_limit_issuer_rewritten",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_reserve_formula_not_load_scaled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_redundant_despite_flags_quality_one",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_create_flag_derivation_set_and_clear",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_trustcreate_dir_full_and_no_target",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_trustcreate_nodes_peer_quality_balance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_existing_balance_sign_limit_quality",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_existing_noripple_set_clear_both_zero",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_existing_freeze_auth_apply",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_reserve_triggers_auth_deep_alone",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_owner_both_sides_and_sender_increase",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_bad_currency_delete_and_dir_failure",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gap_result_codes_and_amendment_defaults",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "c35cb1256ccc5a7c885eac750d5c8a96f059b5f1e7fd71f715aa22cc5c54eca2",
+  "overall_pass": true,
+  "passed": 30,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 30
+}
