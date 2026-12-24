@@ -22,6 +22,13 @@ passed for all 7 listed files; one-byte tamper of REPORT.md
 in a copy reported REPORT.md FAILED, remaining files OK,
 exited nonzero (exit 1). Pin-script grep anchors were
 verified against the pinned source tree before finalizing.
-Hosted verification: PLACEHOLDER — to be filled after push
-with repository URL, commit, and `evidence-gaps` workflow
-run results.
+Hosted verification: repository
+https://github.com/araupooo/postfiatd-trustset-evidence at
+commit `d19af5b60065aa59050cc508012d5230c7962a08`.
+Evidence-gaps CI run 51644807550
+(https://github.com/araupooo/postfiatd-trustset-evidence/actions/runs/51644807550)
+concluded Success on that commit: gap harness, upstream pin,
+manifest, tamper detection, and clean clone all passed.
+Existing evidence CI run 51644807398
+(https://github.com/araupooo/postfiatd-trustset-evidence/actions/runs/51644807398)
+also concluded Success on the same commit.
